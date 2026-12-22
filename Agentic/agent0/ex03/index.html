@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; max-width: 1200px; margin: 2rem auto; padding: 0 1rem; }
+        .edition-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #888; margin-bottom: 0.5rem; }
+        @media (max-width: 768px) { .editions-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+    <div class="editions-grid">
+        <article class="article-card">
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                <h2>Seaweed and Plant Fibers Offer a Path Beyond Plastic</h2>
+                <p>Scientists are developing biodegradable materials that could reduce plastic pollution around the world. Researchers are testing seaweed, cornstarch, and plant fibers as alternatives to conventional plastic.</p>
+                <p>These materials could break down naturally, reduce waste, and protect marine life, but researchers must improve their durability and lower their production costs.</p>
+                <p>Several technical challenges remain before large-scale manufacturing becomes practical. If researchers can solve them, everyday products could move from petroleum-based packaging to renewable materials.</p>
+                <p>"The goal is to make a material that works in daily life and disappears without damaging the environment," a researcher involved in the work said.</p>
+            </div>
+        </article>
+        <article class="article-card">
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                <h2>Researchers Teach Plants to Apply for Plastic's Job</h2>
+                <p>Scientists are developing biodegradable materials to reduce plastic pollution, in the hope that seaweed, cornstarch, and plant fibers will finally accept the packaging assignments plastic has handled for decades.</p>
+                <p>The alternatives could reduce waste and protect marine life, assuming they prove durable enough to survive an ordinary shopping trip and affordable enough to be made in large quantities.</p>
+                <p>So far, the researchers' natural candidates have performed well in laboratories, the preferred setting for any material that is not yet ready to meet a wet supermarket floor.</p>
+                <p>"The goal is to make a material that works in daily life and disappears without damaging the environment," a researcher said, neatly describing the opposite of a successful plastic bag.</p>
+            </div>
+        </article>
+    </div>
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+</body>
+</html>
