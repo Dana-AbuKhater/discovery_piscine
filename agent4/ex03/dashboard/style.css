@@ -1,0 +1,186 @@
+:root {
+    color-scheme: light;
+    --ink: #17212b;
+    --muted: #596a78;
+    --navy: #14283f;
+    --teal: #18a6a6;
+    --teal-light: #e4f6f4;
+    --line: #dce5e9;
+    --paper: #f4f7f8;
+    --white: #ffffff;
+    --content-width: 1080px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.site-header {
+    padding: 3.5rem 1.5rem;
+    background: var(--navy);
+    color: var(--white);
+}
+
+.header-inner,
+.container {
+    width: min(var(--content-width), calc(100% - 3rem));
+    margin: 0 auto;
+}
+
+.header-inner {
+    text-align: center;
+}
+
+.eyebrow {
+    margin: 0 0 0.5rem;
+    color: var(--teal);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+.site-header h1 {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    line-height: 1.15;
+}
+
+.tagline {
+    max-width: 620px;
+    margin: 1rem auto 0;
+    color: #d7e3eb;
+    font-size: 1.05rem;
+}
+
+.container {
+    padding: 3rem 0;
+}
+
+.section + .section {
+    margin-top: 3.5rem;
+}
+
+.section-heading {
+    margin-bottom: 1.25rem;
+}
+
+.section-heading h2 {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.8rem;
+}
+
+.skills-grid,
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.skill-card,
+.tool-card {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--white);
+    box-shadow: 0 5px 18px rgb(20 40 63 / 5%);
+}
+
+.skill-card {
+    padding: 1rem 1.15rem;
+}
+
+.skill-card h3,
+.tool-card h3 {
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+.skill-card p {
+    margin: 0.4rem 0 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+}
+
+.tool-card {
+    padding: 1.4rem;
+    border-top: 4px solid var(--teal);
+}
+
+.tool-heading {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+}
+
+.tool-number {
+    display: inline-grid;
+    width: 2rem;
+    height: 2rem;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--teal-light);
+    color: #087a7a;
+    font-size: 0.8rem;
+    font-weight: 800;
+}
+
+.tool-description {
+    margin: 0.8rem 0 1rem;
+    color: var(--muted);
+}
+
+.tool-output {
+    min-height: 5rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--line);
+    overflow-wrap: anywhere;
+}
+
+.tool-output p {
+    margin: 0 0 0.7rem;
+    white-space: pre-wrap;
+}
+
+.tool-output p:last-child {
+    margin-bottom: 0;
+}
+
+.empty-state {
+    color: var(--muted);
+    font-style: italic;
+}
+
+.site-footer {
+    padding: 1.5rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+@media (max-width: 680px) {
+    .header-inner,
+    .container {
+        width: min(100% - 2rem, var(--content-width));
+    }
+
+    .site-header {
+        padding: 2.5rem 1rem;
+    }
+
+    .skills-grid,
+    .tools-grid {
+        grid-template-columns: 1fr;
+    }
+}
