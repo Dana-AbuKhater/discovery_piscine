@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outreach Emails</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">Sales Outreach</p>
+            <h1 class="publication-name">Prospect Emails</h1>
+            <p class="publication-tagline">Data-driven. Personal. Actually sent.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section>
+            <h2 class="version-heading">Original emails</h2>
+            <div class="emails-list">
+                        <div class="email-card">
+            <div class="email-number">Client 1</div>
+            <p>Hi Sophie,</p>
+            <p>I noticed MediCare Solutions is currently managing patient records with Excel and paper systems across your 120 employees.</p>
+            <p>Given the lack of a centralized data system and the heavy manual workload this creates, how are you preparing for your upcoming Q3 audit?</p>
+            <p>Would you be open to a brief conversation about how we might support your operations during this critical period?</p>
+            <p>Please let me know if this is a priority for you right now.</p>
+            <p>Best regards,</p>
+            <p>Sales Representative</p>
+        </div>
+
+        <div class="email-card">
+            <div class="email-number">Client 2</div>
+            <p>Hi Marcus,</p>
+            <p>I noticed BuildRight Construction manages 12 active sites with 340 employees using WhatsApp groups and printed schedules.</p>
+            <p>Given the lack of real-time visibility and delays in incident reporting, how are you currently tracking site status across the team?</p>
+            <p>I would welcome a brief conversation to understand your current priorities and see if our approach aligns with your needs.</p>
+            <p>Please let me know if you are open to a short call next week.</p>
+            <p>Best regards,</p>
+            <p>Sales Representative</p>
+        </div>
+
+        <div class="email-card">
+            <div class="email-number">Client 3</div>
+            <p>Hello,</p>
+            <p>I am reaching out because our records indicate that your profile is currently incomplete.</p>
+            <p>Without specific details about your company or current priorities, I cannot tailor this message to your needs.</p>
+            <p>Could you point me to the right contact or share a current priority so I can assist you better?</p>
+            <p>I would appreciate a brief reply to help me follow up appropriately.</p>
+            <p>Best regards,</p>
+        </div>
+            </div>
+        </section>
+        <section>
+            <h2 class="version-heading">Emails that account for possible data changes</h2>
+            <div class="emails-list">
+                        <div class="email-card">
+            <div class="email-number">Client 1</div>
+            <p>Hi Sophie,</p>
+            <p>I noticed MediCare Solutions is currently managing patient records with Excel and paper systems.</p>
+            <p>With 120 employees and a Q3 audit approaching, is the lack of a centralized data system still your top operational priority?</p>
+            <p>I would value a brief conversation to see if our approach aligns with your current needs.</p>
+            <p>Please let me know if a short call makes sense for you this week.</p>
+            <p>Best regards,</p>
+            <p>[Your Name]</p>
+        </div>
+
+        <div class="email-card">
+            <div class="email-number">Client 2</div>
+            <p>Hi Marcus,</p>
+            <p>I noticed BuildRight Construction operates 12 active sites with 340 employees, currently managing workflows through WhatsApp groups and printed schedules.</p>
+            <p>Given the challenge of maintaining real-time visibility and rapid incident reporting across those locations, is that still a primary focus for your operations team this year?</p>
+            <p>I would appreciate the chance to briefly discuss how your current setup is handling these visibility gaps.</p>
+            <p>Could we schedule a short call to see if there is a fit for your current priorities?</p>
+            <p>Best regards,</p>
+            <p>[Your Name]</p>
+        </div>
+
+        <div class="email-card">
+            <div class="email-number">Client 3</div>
+            <p>Hi there,</p>
+            <p>I reached out because I do not have specific details about your company or current priorities on file.</p>
+            <p>Could you point me to the right contact or share your main focus right now?</p>
+            <p>I would appreciate a quick note so I can ensure I am speaking to the right person.</p>
+            <p>Let me know if a brief introduction would be helpful.</p>
+            <p>Best regards,</p>
+            <p>Sales Team</p>
+        </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 3x0 &mdash; Feed the Machine &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const list = document.querySelector(".emails-list");
+        if (list && list.children.length === 0) {
+            list.innerHTML = '<p class="empty-state">Run outreach.py to see outreach emails here.</p>';
+        }
+    </script>
+</body>
+</html>
